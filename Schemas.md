@@ -12,7 +12,7 @@ This schema extends `classroom_v1.Schema$CourseWork` and adds a `read?` and a `s
 
 ## Turbo$CourseData
 
-This schema combines `Turbo$CourseWork` and `Turbo$Announcement` into one object with an `[id: string]` to identify the course they belong to.
+This schema combines `Turbo$CourseWork` and `Turbo$Announcement` as arrays into one object with an `[id: string]` to identify the course they belong to.
 
 ## Turbo$Course
 
