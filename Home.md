@@ -1,6 +1,6 @@
 # Turbodrive
 
-This wiki's purpose is currently to document some code features that may be more confusing at first.
+This wiki's purpose is to document code and features in heavier detail than in the comments.
 
 ## Setup
 
